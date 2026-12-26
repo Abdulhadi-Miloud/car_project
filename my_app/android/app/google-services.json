@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "638163019980",
+    "firebase_url": "https://toyota-elite-default-rtdb.firebaseio.com",
+    "project_id": "toyota-elite",
+    "storage_bucket": "toyota-elite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638163019980:android:0854075ef04fca8cc6fa69",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsOcjly4x8auQ4YY_BUo2lzSd7B4x8L9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638163019980:android:873193fdf5f09676c6fa69",
+        "android_client_info": {
+          "package_name": "com.example.toyota_elite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsOcjly4x8auQ4YY_BUo2lzSd7B4x8L9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
